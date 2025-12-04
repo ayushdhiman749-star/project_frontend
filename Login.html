@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body{
+        background-color: #F5F5DC;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-image: url("backgroundlogin.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    /* MAIN HEADING */
+    .page-title{
+        position: absolute;
+        top: 30px;
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #2e4f28;
+        text-align: center;
+        width: 100%;
+        letter-spacing: 1px;
+    }
+
+    /* MAIN LOGIN CONTAINER */
+    #parent{
+        height: 500px;
+        width: 800px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        border: 2px solid #333;
+        border-radius: 10px;
+        overflow: hidden;
+        backdrop-filter: blur(3px);
+    }
+
+    .child{
+        padding: 20px;
+        background-color: white;
+    }
+
+    .child1 h1{
+        color: #267617;
+        font-size: 2rem;
+    }
+
+    /* RIGHT SIDE */
+    .child2{
+        background-color: #F9D199;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .child2 h2{
+        color: #5a3c16;
+        margin-top: 15px;
+        font-weight: 600;
+    }
+
+    button{
+        background-color: black;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: 0.3s ease;
+    }
+
+    button:hover{
+        background-color: #333;
+        transform: scale(1.05);
+    }
+
+    .divider{
+        display: flex;
+        align-items: center;
+        text-align: center;
+        margin: 25px 0;
+    }
+
+    .divider hr{
+        flex: 1;
+        border: none;
+        border-top: 1px solid #ccc;
+    }
+
+    .divider span{
+        padding: 0 10px;
+        font-size: 14px;
+        color: black;
+    }
+
+    form{
+        text-align: left;
+        width: 80%;
+        margin: auto;
+    }
+
+    label{
+        color: black;
+        font-weight: 500;
+    }
+
+    input{
+        width: 100%;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #aaa;
+        margin-bottom: 15px;
+    }
+
+    #forget{
+        display: block;
+        text-align: right;
+        margin-right: 45px;
+        font-size: 13px;
+        color: #333;
+        text-decoration: none;
+    }
+</style>
+
+</head>
+
+<body>
+
+    <!-- TOP HEADING -->
+    <h1 class="page-title">Login</h1>
+
+    <div id="parent">
+
+        <!-- LEFT LOGIN BOX -->
+        <div class="child child1">
+
+            <center>
+                <h1>
+                    <img src="paw-removebg-preview.png" height="70px" />
+                    PET-CARE
+                </h1>
+                <h2 style="color: black;">Welcome Back 👋</h2>
+            </center>
+
+            <a href="https://accounts.google.com" target="_blank">
+                <button>🌐 Sign in with Google</button>
+            </a>
+
+            <div class="divider">
+                <hr><span>OR</span><hr>
+            </div>
+
+            <form>
+                <label>Username / ID :</label>
+                <input type="text" placeholder="Enter your username">
+
+                <label>Password :</label>
+                <input type="password" placeholder="Enter your password">
+            </form>
+
+            <a id="forget" href="#">Forgot password?</a>
+
+            <center>
+                <button>Log In</button>
+            </center>
+
+        </div>
+
+        <!-- RIGHT IMAGE + QUOTE -->
+        <div class="child child2">
+            <img src="login2.png" height="210px" />
+            <h2>"Animals are not our whole life,<br> but they make our lives whole."</h2>
+        </div>
+
+    </div>
+
+</body>
+</html>

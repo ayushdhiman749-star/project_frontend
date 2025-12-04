@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Pet-Folio</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body{
+        background: #f7e9d7; /* Same soft theme as Services */
+        color: #333;
+        padding: 0;
+    }
+
+    /* Navbar */
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background: linear-gradient(90deg, #82b440, #00bcd4);
+        color: white;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: bold;
+        color: white;
+        text-decoration: none;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 25px;
+    }
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 17px;
+        padding: 6px 12px;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+        background: white;
+        color: #82b440;
+    }
+
+    .login-btn {
+        padding: 6px 16px;
+        background: white;
+        color: #82b440;
+        border: none;
+        border-radius: 12px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .login-btn:hover {
+        background: #b2ebf2;
+    }
+
+    /* Header */
+    .header {
+        text-align: center;
+        padding: 50px 20px;
+        font-size: 42px;
+        font-weight: bold;
+        color: #82b440;
+        text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+        background: linear-gradient(135deg, #00bcd4, #82b440);
+        color:white;
+    }
+
+    /* Main container */
+    .container {
+        max-width: 1100px;
+        margin: 30px auto;
+        background: #ffffff;
+        padding: 35px 25px;
+        border-radius: 25px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        text-align: center;
+        border: 3px solid #00bcd4;
+    }
+
+    .container h2 {
+        font-size: 32px;
+        color: #82b440;
+        margin-bottom: 20px;
+    }
+
+    .container p {
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+        color: #555;
+    }
+
+    .container img {
+        width: 250px;
+        margin: 20px auto;
+        display: block;
+        border-radius: 15px;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    /* Sections (Mission, Vision, Why Choose Us) */
+    .section {
+        margin: 30px auto;
+        padding: 30px;
+        border-radius: 20px;
+        max-width: 1100px;
+        text-align: left;
+        background: #fff;
+        border-left: 8px solid #82b440;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        transition: transform 0.3s;
+    }
+
+    .section:hover {
+        transform: scale(1.02);
+    }
+
+    .section h3 {
+        font-size: 26px;
+        margin-bottom: 15px;
+        color: #00bcd4;
+        padding: 10px 15px;
+        border-radius: 12px;
+        display: inline-block;
+        background: #e0f7fa;
+    }
+
+    .section p, .section ul {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+    .section ul {
+        list-style-type: square;
+        padding-left: 20px;
+        color: #555;
+    }
+
+    /* Team section */
+    .team {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 20px;
+    }
+
+    .team-member {
+        background: #e0f7fa;
+        padding: 20px;
+        border-radius: 15px;
+        width: 200px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        border-top: 5px solid #82b440;
+        transition: transform 0.3s;
+    }
+
+    .team-member:hover {
+        transform: scale(1.05);
+    }
+
+    .team-member img {
+        width: 100px;
+        border-radius: 50%;
+        margin-bottom: 10px;
+    }
+
+    .team-member h4 {
+        margin-bottom: 5px;
+        color: #82b440;
+    }
+
+    /* Footer */
+    footer {
+        background: linear-gradient(90deg, #82b440, #00bcd4);
+        padding: 25px 15px;
+        color: white;
+        text-align: center;
+        margin-top: 40px;
+        border-radius: 20px 20px 0 0;
+    }
+
+    .book-btn {
+        margin-top: 15px;
+        display: inline-block;
+        background: #00bcd4;
+        padding: 12px 30px;
+        color: white;
+        font-size: 20px;
+        border-radius: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .book-btn:hover {
+        background: #0097a7;
+        transform: scale(1.05);
+    }
+
+    @media(max-width:768px){
+        nav {
+            flex-direction: column;
+            gap: 10px;
+        }
+        .container, .section {
+            padding: 25px 15px;
+        }
+        .header {
+            font-size: 36px;
+        }
+        .team {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#" class="logo">🐾 Pet-Folio</a>
+        <div class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="registration.html">Register</a>
+            <a href="Services.html">Services</a>
+            <a href="Gallery.html">Gallery</a>
+        </div>
+        <a href="Login.html" target="_blank"><button class="login-btn">Login</button></a>
+    </nav>
+
+    <!-- Header -->
+    <div class="header">
+        🐾 Welcome to Pet-Folio 🐾
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h2>About Us</h2>
+        <p>
+            Pet-Folio genuinely believes in pets' welfare and aims to build a trusting relationship with our furry clients.
+            We ensure pet parents feel fully satisfied with the quality of care and the safe environment we provide.
+        </p>
+        <p>
+            We offer professional grooming and boarding services at affordable prices,
+            ensuring your pet receives comfort, love, and the best care possible.
+        </p>
+        <img src="background-removal.png" alt="Cute Pet Image">
+    </div>
+
+    <!-- Our Mission -->
+    <div class="section">
+        <h3>Our Mission</h3>
+        <p>To provide safe, loving, and professional care for every pet, making pet parents worry-free.</p>
+    </div>
+
+    <!-- Our Vision -->
+    <div class="section">
+        <h3>Our Vision</h3>
+        <p>To become the most trusted and caring pet service in the region, ensuring pets are happy and healthy.</p>
+    </div>
+
+    <!-- Why Choose Us -->
+    <div class="section">
+        <h3>Why Choose Us</h3>
+        <ul>
+            <li>Professional & experienced staff</li>
+            <li>Clean, safe, and friendly environment</li>
+            <li>Affordable and transparent pricing</li>
+            <li>Live updates for pet parents</li>
+            <li>Personalized care for every pet</li>
+        </ul>
+    </div>
+
+    <!-- Our Team -->
+    <div class="section">
+        <h3>Meet Our Team</h3>
+        <div class="team">
+            <div class="team-member">
+                <img src="team1.png" alt="Member">
+                <h4>Dr. Emily</h4>
+                <p>Veterinary Specialist</p>
+            </div>
+            <div class="team-member">
+                <img src="team2.png" alt="Member">
+                <h4>John</h4>
+                <p>Pet Trainer</p>
+            </div>
+            <div class="team-member">
+                <img src="team3.png" alt="Member">
+                <h4>Sara</h4>
+                <p>Grooming Expert</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&#9742; +91 8073470681</p>
+        <p>&#127758; www.Pet-Care.com</p>
+        <div class="book-btn">Book Now →</div>
+    </footer>
+
+</body>
+</html>

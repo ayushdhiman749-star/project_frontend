@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet Services</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body{
+        background: #f7e9d7;   /* Same soft theme as Gallery/About */
+        padding: 30px;
+    }
+
+    .ctn{
+        max-width: 1200px;
+        margin: auto;
+        background: #fff;
+        border-radius: 30px;
+        padding: 40px;
+        display: flex;
+        justify-content: space-between;
+        box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+    }
+
+    .main-ctn{
+        width: 55%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .main-ctn h1{
+        font-size: 2.6rem;
+        font-weight: 700;
+        color: #333;
+    }
+
+    .main-ctn p{
+        font-size: 1.1rem;
+        color: #555;
+        line-height: 1.5;
+    }
+
+    .pet-types img{
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid #eee;
+        margin-right: 5px;
+    }
+
+    .search-bar{
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .search-bar button,
+    .search-btn{
+        background: #82b440;
+        padding: 8px 18px;
+        border: none;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+    .search-bar button:hover,
+    .search-btn:hover{
+        transform: scale(1.08);
+        background: #6c9c32;
+    }
+
+    .search-bar input{
+        padding: 8px 14px;
+        border: 1px solid #444;
+        width: 130px;
+        border-radius: 6px;
+    }
+
+    .hero-right img{
+        width: 380px;
+        height: 380px;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+
+    /* ------- Services Section ------- */
+    .services-section{
+        margin: 40px auto;
+        display: flex;
+        gap: 18px;
+        justify-content: space-between;
+        max-width: 1200px;
+    }
+
+    .service-card{
+        flex: 1;
+        padding: 26px 20px;
+        border-radius: 24px;
+        text-align: center;
+        background: #fff;
+        box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+        transition: 0.3s ease;
+    }
+
+    .page-title{
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #333;
+    letter-spacing: 1px;
+}
+
+
+    .service-card:hover{
+        transform: translateY(-5px);
+    }
+
+    .service-card h2{
+        font-size: 1.4rem;
+        margin-bottom: 10px;
+        font-weight: 700;
+    }
+
+    .service-card p{
+        color: #666;
+        font-size: 1rem;
+    }
+
+    .boarding{ background: #D1FFB0; }
+    .veterinary{ background: #CFF3FF; }
+    .live-video{ background: #FFE1DA; }
+    .training{ background: #DACFFF; }
+    .grooming{ background: #CFFFEF; }
+
+    /* Hover button theme (same as gallery) */
+    button{
+        transition: background 0.3s, transform 0.3s;
+    }
+    button:hover{
+        background: rgba(0,0,0,0.2);
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+</style>
+
+</head>
+<body>
+    <h1 class="page-title">Our Services</h1>
+
+
+    <div class="ctn">
+        <div class="main-ctn">
+            <h1>Loving sitters take care of your pet</h1>
+            <p>Our facility provides professional care-giving in a clean,
+            safe and home-like environment for your pet!</p>
+
+            <div class="pet-types">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/050/393/628/small/cute-curious-gray-and-white-kitten-in-a-long-shot-photo.jpg">
+                <img src="https://hips.hearstapps.com/ghk.h-cdn.co/assets/17/30/1500925839-golden-retriever-puppy.jpg?crop=0.599xw:0.997xh;0.208xw,0&resize=640:*">
+                <img src="https://www.rd.com/wp-content/uploads/2021/04/GettyImages-476744133-scaled.jpg?fit=696%2C463">
+                <img src="https://cdn.pixabay.com/photo/2023/05/29/00/24/blue-tit-8024809_640.jpg">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/European_hamster_%28Cricetus_cricetus%29_Meidling.jpg">
+            </div>
+
+            <div class="search-bar">
+                <button>Drop off</button>
+                <button>Pick up</button>
+                <input type="text" placeholder="Search">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <img src="https://i.pinimg.com/736x/7f/64/3f/7f643f0db514d7971349c416e29e42a8.jpg">
+        </div>
+    </div>
+
+    <div class="services-section">
+        <div class="service-card boarding">
+            <h2>Boarding</h2>
+            <p>We can take any pet for the short and long term!</p>
+        </div>
+
+        <div class="service-card veterinary">
+            <h2>Veterinary</h2>
+            <p>Professional care for your pet!</p>
+        </div>
+
+        <div class="service-card live-video">
+            <h2>Live Video</h2>
+            <p>Watch your pet 24/7 through live cameras!</p>
+        </div>
+
+        <div class="service-card training">
+            <h2>Training</h2>
+            <p>Experienced coaches will improve behaviour!</p>
+        </div>
+
+        <div class="service-card grooming">
+            <h2>Grooming</h2>
+            <p>Your pet will look clean and show-ready!</p>
+        </div>
+    </div>
+
+</body>
+</html>
